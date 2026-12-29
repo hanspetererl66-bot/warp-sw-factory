@@ -40,6 +40,9 @@ The examples target schema version `v1alpha1`.
   along the full lifecycle. Requirements, plan, code, adversarial review on a
   second model family, human decision, and deploy, with four human gates.
   The target app is in [`demo-app`](demo-app).
+- [`examples/09-jira-lifecycle`](examples/09-jira-lifecycle): the lifecycle
+  demo with Jira as the system of record. A Jira agent session starts the run,
+  stage status and gate requests are written back to the Jira issue.
 
 ## Using an example
 

@@ -1,0 +1,17 @@
+schemaVersion: v1alpha1
+name: jira-lifecycle
+description: >-
+  Software factory demo along the full lifecycle: requirements, plan, code,
+  adversarial review, human decision, deploy. Jira is the system of
+  record: work arrives from a Jira agent session and status flows back to the
+  Jira issue. Human gates at spec approval, plan approval, merge, and
+  production promotion.
+alias: Jira Lifecycle
+integrations:
+  - type: jira
+repositories:
+  - owner: hanspetererl66-bot
+    name: lifecycle-demo-app
+agentDefaults:
+  model: auto
+  runner: linux-standard
