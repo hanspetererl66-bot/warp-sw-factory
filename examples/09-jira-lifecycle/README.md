@@ -60,8 +60,10 @@ skills/
 
 Assign the Jira issue to Warp. That opens an agent session, which fires the
 `jira-agent-sessions` automation when the issue is in a listed project.
-Mentioning Warp in a comment is a different event (`app_mentioned`) and does
-not start this factory.
+Mentioning Warp in a comment has its own event (`app_mentioned`), which this
+factory does not listen for. Warp's setup guide suggests a mention can open an
+agent session too, so treat a mention in a listed project as something that may
+start a run.
 
 ## Jira status mapping
 
